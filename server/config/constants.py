@@ -1,0 +1,42 @@
+# server/config/constants.py
+
+# ===== TICK / TIME =====
+TPS = 20
+DEFAULT_DT = 1.0 / TPS
+
+
+# ===== MOVEMENT =====
+THRUST_FORCE = 60.0
+TURN_SPEED = 1.0
+BRAKE_FACTOR = 0.85
+MAX_SPEED = 500.0
+
+
+# ===== DOCKING =====
+DOCK_MARGIN = 30.0
+
+
+# ===== COMBAT =====
+SHOT_COOLDOWN = 0.25        # seconds
+BULLET_SPEED = 420.0
+BULLET_RADIUS = 3.0
+BULLET_LIFETIME = 2.0
+
+ENERGY_MAX = 100.0
+ENERGY_REGEN = 10.0         # per second
+ENERGY_SHOT_COST = 5.0
+ENERGY_THRUST_COST = 4.0
+ENERGY_BRAKE_COST = 3.0
+
+
+# ===== METEORS / SPAWN =====
+SPAWN_INTERVAL = 2.5        # seconds
+SPAWN_RADIUS = 600.0
+METEOR_RADIUS = 18.0
+METEOR_SPEED = 40.0
+METEOR_HP = 30.0
+
+
+# ===== ECONOMY / LOOT =====
+ORE_REWARD = 1
+SCRAP_REWARD = 2
